@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Management System</title>
+</head>
+<body>
+  <h1>HOSPITAL MANAGEMENT SYSTEM</h1>
+
+  <nav>
+    <ul>
+      <li><a href="#add-patient">1. Add Patient</a></li>
+      <li><a href="viewPatients">2. View Patients</a></li>
+      <li><a href="viewDoctors">3. View Doctors</a></li>
+      <li><a href="#book-appointment">4. Book Appointment</a></li>
+    </ul>
+  </nav>
+
+  <hr />
+
+  <section id="add-patient">
+    <h2>Add Patient</h2>
+    <form action="addPatient" method="post">
+      <p>
+        <label for="patientName">Enter Patient Name:</label><br />
+        <input type="text" id="patientName" name="name" required />
+      </p>
+      <p>
+        <label for="patientAge">Enter Patient Age:</label><br />
+        <input type="number" id="patientAge" name="age" min="0" required />
+      </p>
+      <p>
+        <label for="patientGender">Enter Patient Gender:</label><br />
+        <input type="text" id="patientGender" name="gender" required />
+      </p>
+      <button type="submit">Add Patient</button>
+    </form>
+  </section>
+
+  <hr />
+
+  <section id="book-appointment">
+    <h2>Book Appointment</h2>
+    <form action="bookAppointment" method="post">
+      <p>
+        <label for="patientId">Enter Patient Id:</label><br />
+        <input type="number" id="patientId" name="patientId" min="1" required />
+      </p>
+      <p>
+        <label for="doctorId">Enter Doctor Id:</label><br />
+        <input type="number" id="doctorId" name="doctorId" min="1" required />
+      </p>
+      <p>
+        <label for="appointmentDate">Enter appointment date (YYYY-MM-DD):</label><br />
+        <input type="date" id="appointmentDate" name="appointmentDate" required />
+      </p>
+      <button type="submit">Book Appointment</button>
+    </form>
+  </section>
+</body>
+</html>
